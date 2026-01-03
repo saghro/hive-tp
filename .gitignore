@@ -1,0 +1,20 @@
+# Docker volumes
+hadoop_namenode/
+hadoop_datanode/
+hive_postgresql/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Temporary files
+*.tmp
+*~
